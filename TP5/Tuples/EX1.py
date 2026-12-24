@@ -1,0 +1,12 @@
+patient = ("P001", "Ahmed", 25, 1.75, 70.5)
+print(patient)
+print(patient[0])
+print(patient[1])
+print(patient[2])
+print(patient[3], patient[4])
+print(len(patient))
+print("Ahmed" in patient)
+patient = list(patient)
+patient[2] = 26
+patient = tuple(patient)
+print(patient)
